@@ -19,7 +19,7 @@
       "debug": {
         "opt": "-O2",
         "version": "-std=c89",
-        "flags": "-g -fsanitize=address",
+        "flags": "-g",
         "warnings": "-Wall -Wextra -Werror -pedantic -pedantic-errors -Wpedantic",
         "libs": ""
       },
